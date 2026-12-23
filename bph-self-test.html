@@ -451,42 +451,42 @@ body{background:#f3ece0;color:#1f2937}
 <!--Q1-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q1 | 排尿完後仍有殘尿感，有幾次？</div>
-  <div id="r1" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r1" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q2-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q2 | 排完尿後 2 小時內必須再次排尿，有幾次？</div>
-  <div id="r2" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r2" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q3-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q3 | 排尿中途出現斷斷續續，有幾次？</div>
-  <div id="r3" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r3" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q4-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q4 | 感覺很難憋住尿（急尿感），有幾次？</div>
-  <div id="r4" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r4" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q5-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q5 | 尿流細弱無力，有幾次？</div>
-  <div id="r5" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r5" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q6-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q6 | 需要用力或腹部施力才能開始排尿，有幾次？</div>
-  <div id="r6" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r6" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--Q7-->
 <div style="background: #ffffff; border-radius: 14px; border: 1px solid #f2c995; border-left: 5px solid #ffb347; box-shadow: 0px 4px 12px rgba(124,60,0,.07); margin-bottom: 12px; padding: 14px 16px;">
   <div style="color: #5c2e00; font-weight: 700; margin-bottom: 10px;">Q7 | 從入睡到早上起床，平均需起床排尿幾次？</div>
-  <div id="r7" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="r7" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 <!--QOL-->
 <div style="background: rgb(243, 232, 255); border-radius: 10px; border: 1px solid rgb(192, 132, 252); margin-bottom: 16px; padding: 14px 16px;">
   <div style="color: #4a1d96; font-weight: 700; margin-bottom: 10px;">QOL | 如果現在的排尿狀況將維持終生，您的感受如何？（不計入 IPSS 總分）</div>
-  <div id="rqol" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+  <div id="rqol" style="display: flex; flex-wrap: wrap; gap: 9px;"></div>
 </div>
 
 <!--計算按鈕-->
@@ -699,22 +699,42 @@ body{background:#f3ece0;color:#1f2937}
   var q7_opts    = ["0 \u5206 | 0 \u6b21","1 \u5206 | 1 \u6b21","2 \u5206 | 2 \u6b21","3 \u5206 | 3 \u6b21","4 \u5206 | 4 \u6b21","5 \u5206 | 5 \u6b21\u4ee5\u4e0a"];
   var qol_opts   = ["0 \u5206 | \u975e\u5e38\u6eff\u610f","1 \u5206 | \u6eff\u610f","2 \u5206 | \u5927\u81f4\u6eff\u610f","3 \u5206 | \u4e00\u534a\u6eff\u610f\u4e00\u534a\u4e0d\u6eff\u610f","4 \u5206 | \u5927\u81f4\u4e0d\u6eff\u610f","5 \u5206 | \u4e0d\u6eff\u610f","6 \u5206 | \u975e\u5e38\u4e0d\u6eff\u610f"];
 
+  // 分數顏色：0 分綠 → 高分紅；[淡底, 邊框, 字色, 選中漸層起, 選中漸層迄, 選中字色(預設白)]
+  var PAL = [
+    ["#dcf5e1","#4caf6a","#14532d","#2e8b4e","#166534"],
+    ["#ecf7c8","#94b82e","#3f5210","#c3e64a","#9ccc1f","#2c3a08"],
+    ["#fff3b8","#e0b100","#5f4700","#ffe14d","#fac400","#4a3700"],
+    ["#ffe2b8","#f59a23","#6b3a00","#ffb84d","#f7941d","#4a2600"],
+    ["#ffd0b5","#f26b2b","#7a2a00","#cf4a0c","#a03404"],
+    ["#ffc9c9","#e5484d","#7f1d1d","#d12f35","#991b1b"],
+    ["#f5bfd0","#be2558","#6b0f30","#a81c4b","#75102f"]
+  ];
+  function paint(el, on){
+    var c = PAL[parseInt(el.getAttribute("data-val"),10)];
+    el.style.background = on ? "linear-gradient(135deg,"+c[3]+" 0%,"+c[4]+" 100%)" : c[0];
+    el.style.borderColor = on ? c[2] : c[1];
+    el.style.color = on ? (c[5] || "#ffffff") : c[2];
+    el.style.fontWeight = on ? "700" : "600";
+    el.style.boxShadow = on ? "0 0 0 3px #ffffff,0 0 0 5px "+c[2]+",0 6px 14px rgba(60,30,0,.28)" : "0 1px 3px rgba(92,46,0,0.10)";
+  }
+
   function buildRadios(containerId, opts, name){
     var c = document.getElementById(containerId);
     if(!c) return;
     opts.forEach(function(o,i){
       var lbl = document.createElement("label");
-      lbl.style.cssText = "display:inline-block; padding:9px 15px; border:1.5px solid #e8a060; border-radius:999px; font-size:14.5px; cursor:pointer; color:#5c2e00; background:#fffaf4; user-select:none; box-shadow:0 1px 3px rgba(92,46,0,0.08);";
+      lbl.style.cssText = "display:inline-block; padding:9px 15px; border:1.5px solid #e8a060; border-radius:999px; font-size:14.5px; cursor:pointer; user-select:none;";
       lbl.setAttribute("data-val", i);
       lbl.setAttribute("data-name", name);
       lbl.textContent = o;
+      paint(lbl, false);
       lbl.onclick = function(){
         var self = this;
         document.querySelectorAll("label[data-name='"+name+"']").forEach(function(el){
           el.removeAttribute("data-selected");
-          el.style.background="#fffaf4"; el.style.fontWeight="normal"; el.style.color="#5c2e00"; el.style.boxShadow="0 1px 3px rgba(92,46,0,0.08)"; el.style.borderColor="#e8a060";
+          paint(el, false);
         });
-        self.style.background="linear-gradient(135deg,#ffb347 0%,#ff7a18 55%,#d4500a 100%)"; self.style.color="white"; self.style.fontWeight="700"; self.style.boxShadow="0 4px 14px rgba(255,122,24,0.45)"; self.style.borderColor="#ff7a18";
+        paint(self, true);
         self.setAttribute("data-selected","1");
       };
       c.appendChild(lbl);
@@ -786,7 +806,7 @@ body{background:#f3ece0;color:#1f2937}
   window.resetIpss = function(){
     document.querySelectorAll("#ipss-app label[data-name]").forEach(function(el){
       el.removeAttribute("data-selected");
-      el.style.background="#fffaf4"; el.style.fontWeight="normal"; el.style.color="#5c2e00"; el.style.boxShadow="0 1px 3px rgba(92,46,0,0.08)"; el.style.borderColor="#e8a060";
+      paint(el, false);
     });
     var r=document.getElementById("ipss-result");
     r.style.display="none"; r.innerHTML="";
@@ -795,7 +815,7 @@ body{background:#f3ece0;color:#1f2937}
 </script>
 <script>(function(){var s=document.createElement("style");s.textContent=
 "#ipss-app label[data-name]{transition:transform .15s ease,box-shadow .15s ease,background .2s ease}"+
-"#ipss-app label[data-name]:hover{transform:translateY(-2px);border-color:#ff7a18!important}"+
+"#ipss-app label[data-name]:hover{transform:translateY(-2px);filter:saturate(1.25)}"+
 "#ipss-calc,#ipss-reset{transition:transform .15s ease,box-shadow .15s ease}"+
 "#ipss-calc:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(212,80,10,.55),inset 0 1px 0 rgba(255,255,255,.45)!important}"+
 "#ipss-reset:hover{transform:translateY(-2px);background:#fff4ea!important}"+
